@@ -1,15 +1,15 @@
-# Hi, I'm Hailat 👋
+# Hi, I'm Michael 👋
 
-I love building systems that stay up, scale quietly, and page you less.
+DevOps Engineer at [Idempotent](https://idempotent.ch), based in Addis Ababa.
 
-At [Idempotent](https://idempotent.ch), I work as a DevOps Engineer building and running [Dixence](https://dixence.dev) — a software cloud that runs end-to-end encrypted on the infrastructure clients choose, with quantum-resistant encryption and no lock-in.[^dixence] My work spans the full stack: provisioning bare servers into running platforms, managing RKE2 cluster lifecycles across Infomaniak, Exoscale and Hetzner Cloud, and keeping everything observable enough that alerts arrive before clients notice.
+My day-to-day is infrastructure: take a bare server, end up with a production platform. At Idempotent we build and run [Dixence](https://dixence.dev) — a software cloud that deploys end-to-end encrypted on the infrastructure clients choose, with quantum-resistant encryption and no lock-in.[^dixence] Behind that runs a fleet of RKE2 clusters across Infomaniak, Exoscale and Hetzner Cloud that I provision, upgrade and keep boring for clients like Cheel, Ketl, Eclara and Valbilon.
 
-I've built the infrastructure for a growing portfolio of clients — Cheel, Ketl, Eclara, Valbilon and others — using Terraform for AKS and OpenStack, cloud-native storage with CNPG and CSI drivers, and security tooling with Cilium, Falco, Teleport and GitLab CI. The lesson from running production clusters across multiple clouds is the same every time: resilience is designed in, not bolted on.[^sre]
+The stack is Terraform on OpenStack and AKS, CNPG and CSI for storage, Cilium, Falco, Teleport and GitLab CI for security and delivery. Multi-cloud means multi-failure-mode: you learn quickly that the same incident on different providers rarely looks the same, and that the runbook you wrote three months ago is usually wrong in exactly the right places.[^oncall]
 
-I'm also building [opsloom](https://github.com/hailatGH/opsloom), a unified DevOps CLI toolbox being rewritten in Rust, and [k8s-exo-vol-scaler](https://github.com/hailatGH/k8s-exo-vol-scaler), a Kubernetes volume autoscaler for Exoscale. As infrastructure tooling matures and agents automate the routine, I focus on what stays hard: closed feedback loops, upgrade safety, and the gap between what monitoring shows and what actually breaks.
+Outside client work I maintain [opsloom](https://github.com/hailatGH/opsloom), a DevOps CLI toolbox I started in Python and am rewriting in Rust, and [k8s-exo-vol-scaler](https://github.com/hailatGH/k8s-exo-vol-scaler), a Kubernetes volume autoscaler for Exoscale.
 
 ## Footnotes
 
-[^dixence]: Dixence runs on datacenters in Geneva, Zurich and Strasbourg, or on your own servers. Capacity is prepaid, workloads and manifests stay in open formats, and you can leave whenever you choose.
+[^dixence]: Dixence runs on datacenters in Geneva, Zurich and Strasbourg, or on your own servers. Workloads and manifests stay in open formats — you can extend, change or leave whenever you choose.
 
-[^sre]: Managing clusters across multiple cloud providers teaches you blast radius and recovery time the hard way — every incident is a free architecture review.
+[^oncall]: On-call is the fastest feedback loop in infrastructure engineering. Every alert you get once is a gap in your design; every alert you stop getting is a gap you closed.
